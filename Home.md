@@ -1,2 +1,2 @@
 Elaborado por Villavicencio Meza Viviana
-![](https://plataformeros.files.wordpress.com/2018/10/giphy.gif?w=379)
+https://experienciajoven.com/wp-content/uploads/2020/11/programacion_gamer_001.gif
